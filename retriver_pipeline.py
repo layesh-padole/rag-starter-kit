@@ -22,7 +22,7 @@ db = Chroma(
 )
 
 # Search for relevant documents
-query = "Who is CEO of SAS?"
+query = "What is the full form of SAS?"
 
 retriever = db.as_retriever(search_kwargs={"k": 5})
 
